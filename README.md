@@ -1,8 +1,11 @@
-# Prof. Dr. Diego Marques de Carvalho
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
+  <img src="assets/header-light.svg" width="100%" alt="Prof. Dr. Diego Marques de Carvalho: software architecture, AI governance and applied research">
+</picture>
 
-PhD researcher, author and professor working on software architecture, AI code governance and applied data science: how to keep systems understandable and verifiable when AI agents write part of the code.
+**Prof. Dr. Diego Marques de Carvalho.** I work on how to keep systems understandable and verifiable when AI agents write part of the code.
 
-[Book](https://www.amazon.com.br/dp/B0GX34KJHR) · [LinkedIn](https://www.linkedin.com/in/diego-marques-de-carvalho/) · [ORCID](https://orcid.org/0000-0002-5842-4653) · [Google Scholar](https://scholar.google.com.br/citations?user=VnLPJsoAAAAJ&hl=pt-BR&oi=ao) · [Lattes](https://lattes.cnpq.br/3269138001048812)
+[![Book on Amazon](https://img.shields.io/badge/Book-Amazon-232F3E?style=flat-square)](https://www.amazon.com.br/dp/B0GX34KJHR) [![LinkedIn](https://img.shields.io/badge/LinkedIn-profile-0A66C2?style=flat-square)](https://www.linkedin.com/in/diego-marques-de-carvalho/) [![ORCID](https://img.shields.io/badge/ORCID-0000--0002--5842--4653-A6CE39?style=flat-square&logo=orcid&logoColor=white)](https://orcid.org/0000-0002-5842-4653) [![Google Scholar](https://img.shields.io/badge/Google_Scholar-citations-4285F4?style=flat-square&logo=googlescholar&logoColor=white)](https://scholar.google.com.br/citations?user=VnLPJsoAAAAJ&hl=pt-BR&oi=ao) [![Lattes](https://img.shields.io/badge/Lattes-CV-1F4E79?style=flat-square)](https://lattes.cnpq.br/3269138001048812)
 
 ## Focus
 
@@ -18,11 +21,24 @@ PhD researcher, author and professor working on software architecture, AI code g
 | [antes-que-a-ia-reescreva-tudo-site](https://github.com/maxbassoul/antes-que-a-ia-reescreva-tudo-site) | An open reader area for a book on static hosting, with no server to operate | JavaScript, Python, Apps Script | Static site encrypted with AES-256-GCM |
 | [TaskVibe](https://github.com/maxbassoul/TASKVIBE) | Turning informal text into tasks without letting a model act on its own | TypeScript, React, Express, Gemini | Human confirmation for external actions |
 
+<a href="https://github.com/maxbassoul/TASKVIBE"><img src="assets/taskvibe.png" width="100%" alt="TaskVibe interface showing a destructive task waiting for explicit authorization"></a>
+
+<sub>TaskVibe with demo data: a destructive task waits for explicit authorization.</sub>
+
 ## Books
 
-- *Antes que a IA Reescreva Tudo: Arquitetura, governança de código e contenção da deriva arquitetural em projetos assistidos por agentes* (2026). [Amazon](https://www.amazon.com.br/dp/B0GX34KJHR)
-- *Segurança em DevOps* (2025)
-- *Redes sem fio* (2025)
+<table>
+<tr>
+<td width="170"><a href="https://www.amazon.com.br/dp/B0GX34KJHR"><img src="assets/book-cover.webp" width="150" alt="Cover of Antes que a IA Reescreva Tudo"></a></td>
+<td>
+<b><i>Antes que a IA Reescreva Tudo</i></b> (2026)<br>
+Arquitetura, governança de código e contenção da deriva arquitetural em projetos assistidos por agentes.<br><br>
+<a href="https://www.amazon.com.br/dp/B0GX34KJHR">Amazon</a> · <a href="https://github.com/maxbassoul/antes-que-a-ia-reescreva-tudo">Companion toolkit</a> · <a href="https://maxbassoul.github.io/antes-que-a-ia-reescreva-tudo-site/">Reader area</a>
+</td>
+</tr>
+</table>
+
+Also: *Segurança em DevOps* (2025) and *Redes sem fio* (2025).
 
 ## Research
 
@@ -41,12 +57,23 @@ PhD researcher, author and professor working on software architecture, AI code g
 
 ## Technical stack
 
-| Domain | Tools and practices |
-|---|---|
-| Languages | Python, R, JavaScript, TypeScript |
-| AI and data | Artificial intelligence, data science, analytics, applied statistics, prompt engineering |
-| Architecture | Architecture Decision Records, fitness functions, microservices |
-| Delivery and governance | Cloud, DevSecOps, GitHub Actions |
+**Languages**<br>
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![R](https://img.shields.io/badge/R-276DC3?style=flat-square&logo=r&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-8a7a00?style=flat-square&logo=javascript&logoColor=white)
+
+**AI and data**<br>
+Artificial intelligence, data science, analytics, applied statistics, prompt engineering
+
+![Google Gemini](https://img.shields.io/badge/Google_Gemini-886FBF?style=flat-square&logo=googlegemini&logoColor=white)
+
+**Architecture and web**<br>
+Architecture Decision Records, fitness functions, microservices
+
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=white) ![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
+
+**Delivery and governance**<br>
+Cloud, DevSecOps
+
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
 
 ## Contact
 
