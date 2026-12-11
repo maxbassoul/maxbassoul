@@ -15,7 +15,8 @@ PhD researcher, author and professor working on software architecture, AI code g
 | Project | Problem it addresses | Stack | Highlight |
 |---|---|---|---|
 | [antes-que-a-ia-reescreva-tudo](https://github.com/maxbassoul/antes-que-a-ia-reescreva-tudo) | Architectural drift in repositories where AI agents write code | Python, GitHub Actions | `contencao` CLI with a violation ratchet and instruction file checks |
-| [antes-que-a-ia-reescreva-tudo-site](https://github.com/maxbassoul/antes-que-a-ia-reescreva-tudo-site) | A reader area for a book, hosted publicly without publishing its text | JavaScript, Python, Apps Script | Static site encrypted with AES-256-GCM |
+| [antes-que-a-ia-reescreva-tudo-site](https://github.com/maxbassoul/antes-que-a-ia-reescreva-tudo-site) | An open reader area for a book on static hosting, with no server to operate | JavaScript, Python, Apps Script | Static site encrypted with AES-256-GCM |
+| [TaskVibe](https://github.com/maxbassoul/TASKVIBE) | Turning informal text into tasks without letting a model act on its own | TypeScript, React, Express, Gemini | Human confirmation for external actions |
 
 ## Books
 
