@@ -36,6 +36,13 @@ Arquitetura, governança de código e contenção da deriva arquitetural em proj
 <a href="https://www.amazon.com.br/dp/B0GX34KJHR">Amazon</a> · <a href="https://github.com/maxbassoul/antes-que-a-ia-reescreva-tudo">Companion toolkit</a> · <a href="https://maxbassoul.github.io/antes-que-a-ia-reescreva-tudo-site/">Reader area</a>
 </td>
 </tr>
+<tr>
+<td colspan="2">
+<b><i>Quem Decide o Que Importa?</i></b><br>
+Como a inteligência artificial muda a ciência e por que escolher as perguntas continua humano.<br><br>
+<a href="https://www.amazon.com.br/dp/B0HY49DFPC">Amazon</a>
+</td>
+</tr>
 </table>
 
 Also: *Segurança em DevOps* (2025) and *Redes sem fio* (2025).
