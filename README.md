@@ -37,7 +37,8 @@ Arquitetura, governança de código e contenção da deriva arquitetural em proj
 </td>
 </tr>
 <tr>
-<td colspan="2">
+<td width="170"><a href="https://www.amazon.com.br/dp/B0HY49DFPC"><img src="assets/capa.jpeg" width="150" alt="Cover of Quem Decide o Que Importa?"></a></td>
+<td>
 <b><i>Quem Decide o Que Importa?</i></b> (2026)<br>
 Como a inteligência artificial muda a ciência e por que escolher as perguntas continua humano.<br><br>
 <a href="https://www.amazon.com.br/dp/B0HY49DFPC">Amazon</a>
