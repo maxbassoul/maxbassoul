@@ -5,7 +5,7 @@
 
 **Prof. Dr. Diego Marques de Carvalho.** I work on how to keep systems understandable and verifiable when AI agents write part of the code.
 
-[![Book on Amazon](https://img.shields.io/badge/Book-Amazon-232F3E?style=flat-square)](https://www.amazon.com.br/dp/B0GX34KJHR) [![LinkedIn](https://img.shields.io/badge/LinkedIn-profile-0A66C2?style=flat-square)](https://www.linkedin.com/in/diego-marques-de-carvalho/) [![ORCID](https://img.shields.io/badge/ORCID-0000--0002--5842--4653-A6CE39?style=flat-square&logo=orcid&logoColor=white)](https://orcid.org/0000-0002-5842-4653) [![Google Scholar](https://img.shields.io/badge/Google_Scholar-citations-4285F4?style=flat-square&logo=googlescholar&logoColor=white)](https://scholar.google.com.br/citations?user=VnLPJsoAAAAJ&hl=pt-BR&oi=ao) [![Lattes](https://img.shields.io/badge/Lattes-CV-1F4E79?style=flat-square)](https://lattes.cnpq.br/3269138001048812)
+[![Book: Antes que a IA Reescreva Tudo](https://img.shields.io/badge/Book-Antes%20que%20a%20IA%20Reescreva%20Tudo-232F3E?style=flat-square)](https://www.amazon.com.br/dp/B0GX34KJHR) [![Book: Quem Decide o Que Importa?](https://img.shields.io/badge/Book-Quem%20Decide%20o%20Que%20Importa%3F-232F3E?style=flat-square)](https://www.amazon.com.br/dp/B0HY49DFPC) [![LinkedIn](https://img.shields.io/badge/LinkedIn-profile-0A66C2?style=flat-square)](https://www.linkedin.com/in/diego-marques-de-carvalho/) [![ORCID](https://img.shields.io/badge/ORCID-0000--0002--5842--4653-A6CE39?style=flat-square&logo=orcid&logoColor=white)](https://orcid.org/0000-0002-5842-4653) [![Google Scholar](https://img.shields.io/badge/Google_Scholar-citations-4285F4?style=flat-square&logo=googlescholar&logoColor=white)](https://scholar.google.com.br/citations?user=VnLPJsoAAAAJ&hl=pt-BR&oi=ao) [![Lattes](https://img.shields.io/badge/Lattes-CV-1F4E79?style=flat-square)](https://lattes.cnpq.br/3269138001048812)
 
 ## Focus
 
@@ -38,7 +38,7 @@ Arquitetura, governança de código e contenção da deriva arquitetural em proj
 </tr>
 <tr>
 <td colspan="2">
-<b><i>Quem Decide o Que Importa?</i></b><br>
+<b><i>Quem Decide o Que Importa?</i></b> (2026)<br>
 Como a inteligência artificial muda a ciência e por que escolher as perguntas continua humano.<br><br>
 <a href="https://www.amazon.com.br/dp/B0HY49DFPC">Amazon</a>
 </td>
